@@ -1,0 +1,19 @@
+online/gwjx.m3u8
+  s_8fa2f229bbd271::t_2612c81724c59e 45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8cbdd07e61ee55990de33d2044bb24ef340ebbd3",
+  "prompts": {},
+  "sessions": {
+    "s_8fa2f229bbd271": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f29a-fdd1-74e3-affa-8ccf6bbe3025",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "yixi.zyf <yixi.zyf@antgroup.com>"
+    }
+  }
+}
